@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "A fashion-atelier browser game: design, dress, walk the runway. No build step, all graphics are code-generated SVG.",
   "private": true,
+  "author": "Mattia Erigoni (https://github.com/me-deep-me)",
   "license": "MIT",
   "type": "module",
   "scripts": {

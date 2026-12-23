@@ -94,6 +94,8 @@ Set `ROOMS.enabled` to `true`. Devices talk to each other directly; a PeerJS ser
 | `js/app.js` | State, saves, screens, actions |
 | `js/cloud.js`, `js/online.js` | Optional online features |
 
-## License
+## Author and license
+
+Made by [Mattia Erigoni](https://github.com/me-deep-me).
 
 [MIT](LICENSE). The bundled PeerJS library in `vendor/` is MIT too, with its own [license](vendor/peerjs.LICENSE).
