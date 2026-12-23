@@ -4,6 +4,8 @@ A fashion-atelier game for the browser. You run a small maison: design the garme
 
 Built for phones in landscape and installable as a PWA. Plain HTML, CSS and JavaScript modules, with **no build step and no image assets**: every model, garment, fabric and skyline is SVG drawn by code, and the music is synthesised in the browser. The game's interface is in Italian.
 
+**[Play it in your browser](https://me-deep-me.github.io/orlo-e-filo/)** (on a phone, turn it sideways)
+
 ![Home screen](docs/home.jpg)
 
 | Atelier | Dressing room |
