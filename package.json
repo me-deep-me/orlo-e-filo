@@ -1,0 +1,14 @@
+{
+  "name": "orlo-e-filo",
+  "version": "1.0.0",
+  "description": "A fashion-atelier browser game: design, dress, walk the runway. No build step, all graphics are code-generated SVG.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "python -m http.server 5183"
+  },
+  "dependencies": {
+    "web-push": "^3.6.7"
+  }
+}
